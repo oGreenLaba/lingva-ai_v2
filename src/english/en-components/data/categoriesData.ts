@@ -70,7 +70,11 @@ export const categoriesData = {
         {source: 'fascinating', target: 'увлекательный, захватывающий'},
         {source: 'addicted', target: 'зависимый (обычно: addicted to)'},
         {source: 'convenient', target: 'удобный, подходящий'},
-        {source: 'bright', target: 'яркий; светлый (иногда: способный/умный)'}
+        {source: 'bright', target: 'яркий; светлый (иногда: способный/умный)'},
+        {source: 'ancient', target: 'древний'},
+        {source: 'crowded', target: 'многолюдный, переполненный'},
+        {source: 'safer', target: 'безопаснее'},
+        {source: 'sweet', target: 'сладкий'}
     ],
     arrAdverbs: [
         {source: 'near', target: 'рядом'},
@@ -116,7 +120,10 @@ export const categoriesData = {
         {source: 'probably', target: 'вероятно, возможно'},
         {source: 'suddenly', target: 'вдруг, внезапно'},
         {source: 'easily', target: 'легко, без труда'},
-        {source: 'basically', target: 'в основном; по сути'}
+        {source: 'basically', target: 'в основном; по сути'},
+        {source: 'too much', target: 'слишком много; чрезмерно'},
+        {source: 'wherever', target: 'где бы ни; где угодно'},
+        {source: 'whenever', target: 'когда бы ни; когда угодно'}
     ],
     arrConjunctionsAndParticle: [
         {source: 'so', target: 'так'},
@@ -125,6 +132,7 @@ export const categoriesData = {
         {source: 'or', target: 'или'},
         {source: 'because', target: 'потому что'},
         {source: 'well', target: 'ну, что ж'},
+        {source: 'than', target: 'чем (в сравнении)'},
     ],
     arrDayAndTime: [
         {source: 'Monday', target: 'Понедельник'},
@@ -284,7 +292,15 @@ export const categoriesData = {
         {source: 'occasion', target: 'случай, повод; (также) мероприятие/событие'},
         {source: 'mashed potatoes', target: 'картофельное пюре'},
         {source: 'baked potatoes', target: 'запечённый картофель / печёная картошка'},
-        {source: 'whole grain bread', target: 'цельнозерновой хлеб'}
+        {source: 'whole grain bread', target: 'цельнозерновой хлеб'},
+        {source: 'deaths', target: 'смерти (мн. ч.)'},
+        {source: 'sweater', target: 'свитер'},
+        {source: 'tourist destination', target: 'туристическое направление, место для туристов'},
+        {source: 'route', target: 'маршрут, путь'},
+        {source: 'alphabet', target: 'алфавит'},
+        {source: 'knowledge', target: 'знание, знания'},
+        {source: 'tip', target: 'совет, подсказка'},
+        {source: 'loser', target: 'проигравший, неудачник'}
     ],
     arrPhrases: [
         {source: 'Me too', target: 'Я тоже'},
@@ -387,6 +403,11 @@ export const categoriesData = {
         {source: 'for decades to come', target: 'на десятилетия вперёд'},
         {source: 'Trick or treat', target: 'Сладость или гадость'},
         {source: 'ways of preparing', target: 'способы приготовления'},
+        {source: 'Don\'t be a bad loser.', target: 'Не будь плохим проигравшим; умей достойно проигрывать.'},
+        {source: 'Come this way, please.', target: 'Пройдите(те) сюда, пожалуйста.'},
+        {source: 'Go ahead.', target: 'Вперёд; продолжай(те).'},
+        {source: 'A person was made redundant', target: 'Человека сократили.'},
+        {source: 'smile and wave!', target: 'Улыбайся и маши!'},
     ],
     arrPrepositions: [
         {source: 'for', target: 'для'},
@@ -418,6 +439,7 @@ export const categoriesData = {
         {source: 'until', target: 'до тех пор пока, до (времени)'},
         {source: 'except', target: 'кроме, за исключением'},
         {source: 'towards /təˈwɔrdz/', target: 'по направлению к, в сторону'},
+        {source: 'below', target: 'ниже, под'},
     ],
     arrProgrammingLanguage: [
         {source: 'Is not defined', target: 'Не существует'},
@@ -455,6 +477,7 @@ export const categoriesData = {
         {source: 'other', target: 'другой, другие'},
         {source: 'somebody', target: 'кого либо, кто либо'},
         {source: 'everybody', target: 'все, каждый'},
+        {source: 'whoever', target: 'кто бы ни; любой, кто'},
         {source: 'several', target: 'несколько'},
         {source: 'nothing', target: 'ничего'},
         {source: 'anything', target: 'что-то, что-нибудь, ничего (в отрицаниях)'},
@@ -565,7 +588,13 @@ export const categoriesData = {
         {source: 'appeared', target: 'появился'},
         {source: 'disappear', target: 'исчезать'},
         {source: 'invented', target: 'изобрёл, придумал'},
-        {source: 'to inspire', target: 'вдохновлять'}
+        {source: 'to inspire', target: 'вдохновлять'},
+        {source: 'bites', target: 'кусает (форма 3-го лица от bite)'},
+        {source: 'floats', target: 'плавает; держится на поверхности (форма 3-го лица от float)'},
+        {source: 'permit', target: 'разрешать (формально)'},
+        {source: 'let', target: 'позволять, разрешать'},
+        {source: 'must', target: 'должен; нужно'},
+        {source: 'to shine', target: 'сиять, светить'}
     ],
     arrFromMyVideo: [
         {source: 'Listen', target: 'слушать'},
