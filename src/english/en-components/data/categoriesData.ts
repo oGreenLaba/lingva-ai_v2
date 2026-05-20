@@ -74,7 +74,10 @@ export const categoriesData = {
         {source: 'ancient', target: 'древний'},
         {source: 'crowded', target: 'многолюдный, переполненный'},
         {source: 'safer', target: 'безопаснее'},
-        {source: 'sweet', target: 'сладкий'}
+        {source: 'sweet', target: 'сладкий'},
+        {source: 'deepest', target: 'самый глубокий'},
+        {source: 'excellent', target: 'отличный, превосходный'},
+        {source: 'huge', target: 'огромный'}
     ],
     arrAdverbs: [
         {source: 'near', target: 'рядом'},
@@ -133,6 +136,7 @@ export const categoriesData = {
         {source: 'because', target: 'потому что'},
         {source: 'well', target: 'ну, что ж'},
         {source: 'than', target: 'чем (в сравнении)'},
+        {source: 'though', target: 'хотя'},
     ],
     arrDayAndTime: [
         {source: 'Monday', target: 'Понедельник'},
@@ -300,7 +304,20 @@ export const categoriesData = {
         {source: 'alphabet', target: 'алфавит'},
         {source: 'knowledge', target: 'знание, знания'},
         {source: 'tip', target: 'совет, подсказка'},
-        {source: 'loser', target: 'проигравший, неудачник'}
+        {source: 'loser', target: 'проигравший, неудачник'},
+        {source: 'founder', target: 'основатель'},
+        {source: 'predictions', target: 'предсказания, прогнозы'},
+        {source: 'accident', target: 'несчастный случай, авария'},
+        {source: 'variety', target: 'разнообразие; разновидность'},
+        {source: 'treatments', target: 'лечение; методы лечения'},
+        {source: 'surface', target: 'поверхность'},
+        {source: 'suite', target: 'номер люкс; комплект, набор'},
+        {source: 'emergencies', target: 'чрезвычайные ситуации'},
+        {source: 'features', target: 'особенности, функции'},
+        {source: 'coast', target: 'побережье, берег'},
+        {source: 'cave', target: 'пещера'},
+        {source: 'massage', target: 'массаж'},
+        {source: 'habit', target: 'привычка'}
     ],
     arrPhrases: [
         {source: 'Me too', target: 'Я тоже'},
@@ -408,6 +425,12 @@ export const categoriesData = {
         {source: 'Go ahead.', target: 'Вперёд; продолжай(те).'},
         {source: 'A person was made redundant', target: 'Человека сократили.'},
         {source: 'smile and wave!', target: 'Улыбайся и маши!'},
+        {source: 'gonna', target: 'собираюсь; разговорная форма going to'},
+        {source: "I'm gonna go", target: 'Я собираюсь идти/уйти'},
+        {source: 'Hold on for a minute.', target: 'Подожди минуту.'},
+        {source: "It's got the sea.", target: 'Там есть море.'},
+        {source: "What's going on?", target: 'Что происходит?'},
+        {source: "It doesn't seem", target: 'Не кажется; не похоже'},
     ],
     arrPrepositions: [
         {source: 'for', target: 'для'},
@@ -583,7 +606,7 @@ export const categoriesData = {
         {source: 'to promise', target: 'обещать'},
         {source: 'complained', target: 'жаловаться (прош. вр.)'},
         {source: 'promise', target: 'обещать'},
-        {source: 'thought', target: 'думал (сот)'},
+        {source: 'thought', target: 'мысль; думал (прош. вр. от think)'},
         {source: 'appears', target: 'появляется'},
         {source: 'appeared', target: 'появился'},
         {source: 'disappear', target: 'исчезать'},
@@ -594,7 +617,12 @@ export const categoriesData = {
         {source: 'permit', target: 'разрешать (формально)'},
         {source: 'let', target: 'позволять, разрешать'},
         {source: 'must', target: 'должен; нужно'},
-        {source: 'to shine', target: 'сиять, светить'}
+        {source: 'to shine', target: 'сиять, светить'},
+        {source: 'confirm', target: 'подтверждать'},
+        {source: 'hope', target: 'надеяться'},
+        {source: 'treat', target: 'лечить; обращаться с кем-то; угощать'},
+        {source: 'afford', target: 'позволить себе'},
+        {source: 'beware', target: 'остерегаться'}
     ],
     arrFromMyVideo: [
         {source: 'Listen', target: 'слушать'},
